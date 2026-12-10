@@ -277,9 +277,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Durgesh22112005&bg_color=0A101F&color=22D3EE&line=A78BFA&point=10B981&area=true&area_color=A78BFA&hide_border=true&custom_title=30-Day%20Contribution%20Graph">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Durgesh22112005&bg_color=FFFFFF&color=0891B2&line=7C3AED&point=059669&area=true&area_color=7C3AED&hide_border=true&custom_title=30-Day%20Contribution%20Graph">
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Durgesh22112005&bg_color=0A101F&color=22D3EE&line=A78BFA&point=10B981&area=true&area_color=A78BFA&hide_border=true&custom_title=30-Day%20Contribution%20Graph" alt="GitHub contribution activity graph">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Durgesh22112005&theme=tokyonight">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Durgesh22112005&theme=default">
+    <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Durgesh22112005&theme=tokyonight" alt="GitHub contribution profile summary">
   </picture>
 </p>
 
