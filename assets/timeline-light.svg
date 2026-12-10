@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="540" viewBox="0 0 1180 540" role="img" aria-label="Experience, Achievements and Education">
+  <defs>
+    <pattern id="tg" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#0891B2" stroke-opacity="0.06" stroke-width="0.8"/>
+    </pattern>
+    <linearGradient id="spineGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0891B2"/>
+      <stop offset="0.5" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    @keyframes pulse { 0%,100% { opacity:1; transform:scale(1); } 50% { opacity:0.35; transform:scale(0.8); } }
+    @keyframes flow { 0% { stroke-dashoffset: 36; } 100% { stroke-dashoffset: 0; } }
+    .node { transform-origin: 0 0; animation: pulse 2s ease-in-out infinite; }
+    .node2 { transform-origin: 0 0; animation: pulse 2s ease-in-out -1s infinite; }
+    .dash-flow { stroke-dasharray: 6 6; animation: flow 1.8s linear infinite; }
+  </style>
+  <rect width="1180" height="540" rx="18" fill="#F4F7FB"/>
+  <rect width="1180" height="540" rx="18" fill="url(#tg)"/>
+  <rect x="1" y="1" width="1178" height="538" rx="17" fill="none" stroke="#64748B" stroke-opacity=".3"/>
+
+  <!-- LEFT PANEL: EXPERIENCE -->
+  <rect x="20" y="20" width="560" height="500" rx="14" fill="#FFFFFF" stroke="#64748B" stroke-opacity=".3"/>
+  <text x="44" y="52" font-size="13" font-weight="700" letter-spacing="2" fill="#0891B2">EXPERIENCE.LOG</text>
+  <text x="556" y="52" text-anchor="end" font-size="11" fill="#059669">● INDUSTRY &amp; STARTUP</text>
+  <line x1="44" y1="64" x2="556" y2="64" stroke="#64748B" stroke-opacity=".2"/>
+
+  <!-- Vertical glowing timeline spine -->
+  <line x1="56" y1="98" x2="56" y2="468" stroke="url(#spineGrad)" stroke-width="2.5" stroke-opacity=".45"/>
+  <line x1="56" y1="98" x2="56" y2="468" stroke="#0891B2" stroke-width="2" class="dash-flow"/>
+
+  <!-- Experience 1 -->
+  <g transform="translate(56, 108)">
+    <circle cx="0" cy="0" r="10" fill="#0891B2" fill-opacity=".18"/>
+    <circle class="node" cx="0" cy="0" r="5" fill="#0891B2"/>
+  </g>
+  <rect x="80" y="84" width="476" height="206" rx="11" fill="#F8FAFC" stroke="#0891B2" stroke-opacity=".38"/>
+  <text x="98" y="110" font-size="15" font-weight="700" fill="#0F172A">Hybrid Energy Generation Startup</text>
+  <rect x="374" y="92" width="166" height="24" rx="12" fill="#059669" fill-opacity="0.12" stroke="#059669" stroke-opacity=".6"/>
+  <text x="457" y="108" text-anchor="middle" font-size="10" font-weight="700" fill="#059669">-35% DOWNTIME</text>
+  <text x="98" y="132" font-size="12" font-weight="700" fill="#7C3AED">Product Development Team</text>
+  <g font-size="11.5" fill="#475569">
+    <text x="98" y="160">▸ Solar-kinetic hybrid renewable prototype (-35% downtime)</text>
+    <text x="98" y="184">▸ Built cloud-enabled real-time energy-metric platform</text>
+    <text x="98" y="208">▸ Evaluated 10+ funding tracks &amp; built investor pitch deck</text>
+    <text x="98" y="232">▸ Led prototype validation cycles &amp; operational tuning</text>
+  </g>
+  <rect x="98" y="250" width="90" height="22" rx="6" fill="#0891B2" fill-opacity="0.12"/>
+  <text x="143" y="265" text-anchor="middle" font-size="10" fill="#0891B2">CLOUD</text>
+  <rect x="196" y="250" width="112" height="22" rx="6" fill="#7C3AED" fill-opacity="0.12"/>
+  <text x="252" y="265" text-anchor="middle" font-size="10" fill="#7C3AED">TELEMETRY</text>
+  <rect x="316" y="250" width="106" height="22" rx="6" fill="#059669" fill-opacity="0.12"/>
+  <text x="369" y="265" text-anchor="middle" font-size="10" fill="#059669">PROTOTYPE</text>
+
+  <!-- Experience 2 -->
+  <g transform="translate(56, 332)">
+    <circle cx="0" cy="0" r="10" fill="#7C3AED" fill-opacity=".18"/>
+    <circle class="node2" cx="0" cy="0" r="5" fill="#7C3AED"/>
+  </g>
+  <rect x="80" y="308" width="476" height="190" rx="11" fill="#F8FAFC" stroke="#7C3AED" stroke-opacity=".38"/>
+  <text x="98" y="334" font-size="15" font-weight="700" fill="#0F172A">Imagecon Pvt Ltd</text>
+  <rect x="374" y="316" width="166" height="24" rx="12" fill="#0891B2" fill-opacity="0.12" stroke="#0891B2" stroke-opacity=".6"/>
+  <text x="457" y="332" text-anchor="middle" font-size="10" font-weight="700" fill="#0891B2">-28% API LATENCY</text>
+  <text x="98" y="356" font-size="12" font-weight="700" fill="#0891B2">Flutter Developer Intern</text>
+  <g font-size="11.5" fill="#475569">
+    <text x="98" y="384">▸ Integrated 6+ RESTful APIs reducing latency by ~28%</text>
+    <text x="98" y="408">▸ Improved UI responsiveness under heavy load</text>
+    <text x="98" y="432">▸ Resolved bottlenecks to strengthen app stability</text>
+  </g>
+  <rect x="98" y="454" width="90" height="22" rx="6" fill="#0891B2" fill-opacity="0.12"/>
+  <text x="143" y="469" text-anchor="middle" font-size="10" fill="#0891B2">FLUTTER</text>
+  <rect x="196" y="454" width="106" height="22" rx="6" fill="#7C3AED" fill-opacity="0.12"/>
+  <text x="249" y="469" text-anchor="middle" font-size="10" fill="#7C3AED">REST APIS</text>
+  <rect x="310" y="454" width="118" height="22" rx="6" fill="#059669" fill-opacity="0.12"/>
+  <text x="369" y="469" text-anchor="middle" font-size="10" fill="#059669">PERFORMANCE</text>
+
+  <!-- RIGHT PANEL: ACHIEVEMENTS & EDUCATION -->
+  <rect x="600" y="20" width="560" height="500" rx="14" fill="#FFFFFF" stroke="#64748B" stroke-opacity=".3"/>
+  <text x="624" y="52" font-size="13" font-weight="700" letter-spacing="2" fill="#7C3AED">HONORS &amp; ACADEMICS</text>
+  <text x="1136" y="52" text-anchor="end" font-size="11" fill="#D97706">★ VERIFIED RECORD</text>
+  <line x1="624" y1="64" x2="1136" y2="64" stroke="#64748B" stroke-opacity=".2"/>
+
+  <!-- 4 Achievement rows -->
+  <rect x="624" y="84" width="512" height="62" rx="10" fill="#F8FAFC" stroke="#64748B" stroke-opacity=".25"/>
+  <rect x="636" y="98" width="116" height="34" rx="7" fill="#0891B2" fill-opacity="0.12" stroke="#0891B2" stroke-opacity=".55"/>
+  <text x="694" y="119" text-anchor="middle" font-size="11" font-weight="700" fill="#0891B2">TOP 10 / 150+</text>
+  <text x="768" y="110" font-size="13" font-weight="700" fill="#0F172A">24-Hour NEXT HACKATHON</text>
+  <text x="768" y="130" font-size="11" fill="#475569">Recognized by the District Collector of Erode</text>
+
+  <rect x="624" y="156" width="512" height="62" rx="10" fill="#F8FAFC" stroke="#64748B" stroke-opacity=".25"/>
+  <rect x="636" y="170" width="116" height="34" rx="7" fill="#059669" fill-opacity="0.12" stroke="#059669" stroke-opacity=".55"/>
+  <text x="694" y="191" text-anchor="middle" font-size="11" font-weight="700" fill="#059669">6-MO INCUBATION</text>
+  <text x="768" y="182" font-size="13" font-weight="700" fill="#0F172A">Startup Incubation Award</text>
+  <text x="768" y="202" font-size="11" fill="#475569">Selected as Top 10 team for 6-month incubation support</text>
+
+  <rect x="624" y="228" width="512" height="62" rx="10" fill="#F8FAFC" stroke="#64748B" stroke-opacity=".25"/>
+  <rect x="636" y="242" width="116" height="34" rx="7" fill="#7C3AED" fill-opacity="0.12" stroke="#7C3AED" stroke-opacity=".55"/>
+  <text x="694" y="263" text-anchor="middle" font-size="11" font-weight="700" fill="#7C3AED">TOP 5 / 100+</text>
+  <text x="768" y="254" font-size="13" font-weight="700" fill="#0F172A">40-Hour HackSprint (Iamneo)</text>
+  <text x="768" y="274" font-size="11" fill="#475569">Ranked Top 5 at Sri Krishna Engineering Campus</text>
+
+  <rect x="624" y="300" width="512" height="58" rx="10" fill="#F8FAFC" stroke="#64748B" stroke-opacity=".25"/>
+  <rect x="636" y="312" width="116" height="34" rx="7" fill="#D97706" fill-opacity="0.12" stroke="#D97706" stroke-opacity=".55"/>
+  <text x="694" y="333" text-anchor="middle" font-size="11" font-weight="700" fill="#D97706">2ND PRIZE</text>
+  <text x="768" y="325" font-size="13" font-weight="700" fill="#0F172A">Digital Design Competition</text>
+  <text x="768" y="344" font-size="11" fill="#475569">Awarded Second Prize in visual &amp; digital design</text>
+
+  <!-- Education HUD card -->
+  <rect x="624" y="372" width="512" height="126" rx="11" fill="#F8FAFC" stroke="#7C3AED" stroke-opacity=".45"/>
+  <text x="642" y="396" font-size="11" font-weight="700" letter-spacing="1.5" fill="#0891B2">EDUCATION.NODE // 2023–2027</text>
+  <rect x="1008" y="380" width="112" height="22" rx="11" fill="#059669" fill-opacity="0.12" stroke="#059669" stroke-opacity=".6"/>
+  <text x="1064" y="395" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">CGPA 7.9 / 10</text>
+  <text x="642" y="421" font-size="13.5" font-weight="700" fill="#0F172A">Sri Krishna College of Technology</text>
+  <text x="642" y="441" font-size="11.5" fill="#475569">B.E. Computer Science &amp; Engineering · Anna University</text>
+  <text x="642" y="463" font-size="11" fill="#475569">12th (HSC): 89.5% (2023)  ·  10th (SSLC): 100% (2021)</text>
+  <text x="642" y="484" font-size="10.5" fill="#7C3AED">COURSEWORK: DSA · OS · DBMS · CN · OOP · SYSTEM DESIGN</text>
+</svg>

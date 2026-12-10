@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="58" viewBox="0 0 1180 58" role="img" aria-label="TECHNICAL MATRIX &amp; CORE DOMAINS">
+  <defs>
+    <linearGradient id="hg" x1="0" x2="1">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="0.5" stop-color="#0891B2"/>
+      <stop offset="1" stop-color="#059669"/>
+    </linearGradient>
+    <clipPath id="hc"><rect x="16" y="48" width="1148" height="3" rx="1.5"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    @keyframes scan { 0%,100% { transform: translateX(-220px); } 50% { transform: translateX(220px); } }
+    @keyframes blink { 0%,100% { opacity:1; } 50% { opacity:0.3; } }
+    .bar { animation: scan 5s ease-in-out infinite; }
+    .dia { animation: blink 1.8s ease-in-out infinite; }
+  </style>
+  <rect width="1180" height="58" rx="12" fill="#F4F7FB"/>
+  <rect x="1" y="1" width="1178" height="56" rx="11" fill="none" stroke="#64748B" stroke-opacity=".28"/>
+  <polygon class="dia" points="32,26 40,18 48,26 40,34" fill="#0891B2"/>
+  <text x="62" y="31" font-size="16" font-weight="700" letter-spacing="1.5" fill="#7C3AED">03</text>
+  <text x="106" y="31" font-size="16" font-weight="700" letter-spacing="1.2" fill="#0F172A">TECHNICAL MATRIX &amp; CORE DOMAINS</text>
+  <rect x="1010" y="13" width="146" height="24" rx="6" fill="#FFFFFF" stroke="#0891B2" stroke-opacity=".45"/>
+  <text x="1083" y="29" text-anchor="middle" font-size="11" letter-spacing="1" fill="#0891B2">SYS.MOD_03</text>
+  <g clip-path="url(#hc)">
+    <rect x="-220" y="48" width="1620" height="3" fill="url(#hg)" class="bar"/>
+  </g>
+</svg>
