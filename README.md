@@ -14,11 +14,19 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Salem%2C%20Tamil%20Nadu-India-0A101F?style=for-the-badge&logo=googlemaps&logoColor=22D3EE&labelColor=101A2D" alt="Location">
+  &nbsp;&nbsp;
   <img src="https://img.shields.io/badge/B.E.%20CSE-SKCT%20%C2%B7%207.9%20CGPA-7C3AED?style=for-the-badge&labelColor=101A2D" alt="SKCT B.E. CSE">
+  &nbsp;&nbsp;
   <img src="https://img.shields.io/badge/Repositories-26%20Public-0891B2?style=for-the-badge&logo=github&logoColor=white&labelColor=101A2D" alt="Repositories">
-  <img src="https://img.shields.io/badge/Status-Available%20to%20Build-10B981?style=for-the-badge&labelColor=101A2D" alt="Available to Build">
-  <img src="https://komarev.com/ghpvc/?username=Durgesh22112005&style=for-the-badge&color=A78BFA&labelColor=101A2D&label=VIEWS" alt="Profile Views">
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Available%20to%20Build-10B981?style=for-the-badge&labelColor=101A2D" alt="Available to Build">
+  &nbsp;&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=Durgesh22112005&style=for-the-badge&color=A78BFA&label=PROFILE+VIEWS" alt="Profile Views">
+</p>
+
+<br>
 
 <p align="center">
   <em>Computer Science and Engineering student experienced in backend and mobile application development, REST API integration, real-time systems, and cloud-enabled AI solutions.</em>
@@ -214,23 +222,45 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+  &nbsp;
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  &nbsp;
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  &nbsp;
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  &nbsp;
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  &nbsp;
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+  &nbsp;
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
+  &nbsp;
   <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native">
+  &nbsp;
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+  &nbsp;
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot">
+  &nbsp;
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO">
+  &nbsp;
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  &nbsp;
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  &nbsp;
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase">
+  &nbsp;
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  &nbsp;
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS">
+  &nbsp;
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
 
